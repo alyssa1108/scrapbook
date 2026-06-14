@@ -1,0 +1,65 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #013220; /* Forest green */
+  color: #FFD700; /* Gold */
+  text-align: center;
+}
+
+.page {
+  padding: 40px;
+}
+
+.hidden {
+  display: none;
+}
+
+h1 {
+  font-family: 'Cursive', serif;
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-family: 'Cursive', serif;
+  font-size: 1.8em;
+  margin-bottom: 8px;
+}
+
+button {
+  background: #FFD700;
+  color: #013220;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.chapter {
+  border: 3px solid #FFD700;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.05); /* subtle page feel */
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.chapter img {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 15px;
+  border: 2px solid #FFD700;
+}
+
+p {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
